@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import Logo from '@/components/Logo.vue';
 import {
   PhFacebookLogo,
   PhTwitterLogo,
@@ -20,10 +21,7 @@ const currentYear = new Date().getFullYear();
 
         <!-- Column 1: Brand & About -->
         <div class="flex flex-col space-y-4">
-          <router-link to="/"
-            class="text-2xl font-bold text-white hover:opacity-85 transition-opacity duration-300 inline-block focus:outline-none focus:ring-2 focus:ring-primary rounded-md">
-            ScholarWorld
-          </router-link>
+          <Logo />
           <p class="text-white/80 text-sm leading-relaxed max-w-xs">
             Empowering students to achieve their dreams through education.
           </p>
