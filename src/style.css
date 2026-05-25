@@ -7,24 +7,36 @@
   /* Light Theme - ScholarWorld */
   --background: oklch(0.98 0 0);
   --foreground: oklch(0.12 0 0);
-  --primary: oklch(0.62 0.22 260); /* Bright Blue */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.12 0 0);
+  --primary: oklch(0.62 0.22 260);
+  /* Bright Blue */
   --secondary: oklch(0.15 0 0);
-  --accent: oklch(0.45 0.22 260); /* Deep Blue */
-  --success: oklch(0.65 0.15 142); /* Green */
-  --warning: oklch(0.8 0.15 70); /* Orange */
-  --danger: oklch(0.65 0.2 25); /* Red */
-  --border: oklch(0.88 0 0);
+  --accent: oklch(0.45 0.22 260);
+  /* Deep Blue */
+  --success: oklch(0.65 0.15 142);
+  /* Green */
+  --warning: oklch(0.8 0.15 70);
+  /* Orange */
+  --danger: oklch(0.65 0.2 25);
+  /* Red */
+  --border: oklch(0.9 0 0);
   --radius: 0.5rem;
 }
 
 .dark {
   /* Dark Theme - ScholarWorld */
-  --background: oklch(0.16 0 0);
+  --background: #0f172a;
   --foreground: oklch(0.98 0 0);
-  --success: oklch(0.7 0.15 142); /* Green */
-  --warning: oklch(0.78 0.15 70); /* Orange */
-  --danger: oklch(0.7 0.2 25); /* Red */
-  --border: oklch(0.88 0 0);
+  --card: #1a2230;
+  --card-foreground: oklch(0.98 0 0);
+  --success: oklch(0.7 0.15 142);
+  /* Green */
+  --warning: oklch(0.78 0.15 70);
+  /* Orange */
+  --danger: oklch(0.7 0.2 25);
+  /* Red */
+  --border: oklch(0.28 0.01 250);
 }
 
 @theme inline {
@@ -32,6 +44,8 @@
   --font-mono: "Geist Mono", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
   --color-primary: var(--primary);
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
@@ -116,6 +130,7 @@ p {
 
 a,
 button {
+  transition: color 0.2s ease, background-color 0.2s ease;
   @apply cursor-pointer;
 }
 
@@ -158,6 +173,7 @@ label {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -168,6 +184,7 @@ label {
     transform: translateY(10px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;

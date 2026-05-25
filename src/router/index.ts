@@ -9,7 +9,7 @@ const router = createRouter({
       children: [
         {
           path: "",
-          name: "Home",
+          name: "home",
           component: () => import("../pages/Home.vue"),
         },
       ],
@@ -23,6 +23,11 @@ const router = createRouter({
           path: "login",
           name: "login",
           component: () => import("../pages/auth/Login.vue"),
+        },
+        {
+          path: "register",
+          name: "register",
+          component: () => import("../pages/auth/Register.vue"),
         },
       ],
     },
